@@ -10,10 +10,21 @@ I enjoy exploring emerging technologies and sharing engineering insights — fro
 
 ## 🚀 Featured Projects
 
-| Project | Description | Available on |
-|---|---|---|
-| **JH Task Tracker** | An AI-powered productivity app | [Anna Store](https://anna.partners/store/@jessamyh/jh-task-tracker) |
-| **JH AI Observatory** | An open-source AI usage analytics tool, also available as an Agent Skill | [Agensi.io](https://www.agensi.io/skills/jh-ai-observatory) |
+### ☁️ Cloud & DevOps
+
+| Project | Description | Links |
+| --- | --- | --- |
+| **AWS Microservices Deployment** | | [YouTube](https://youtu.be/B0Qhtbgr5Ks) |
+| **AWS Cost Analysis** | | [View on Portfolio](https://jessamyh.com) |
+| **JH Task Tracker · AWS Deployment** | Provisioned S3 and CloudFront with Terraform and automated deployments with GitHub Actions and OIDC, without long-lived AWS credentials. | [GitHub](https://github.com/JessamyH/jh-taskops) |
+| **JH Gallery** | Built a media gallery with a Python and FFmpeg build pipeline, private S3 storage, CloudFront and Terraform. | [GitHub](https://github.com/JessamyH/jh-gallery) |
+
+### ✨ AI Products
+
+| Project | Description | Links |
+| --- | --- | --- |
+| **JH Task Tracker** | An AI-powered productivity app for tracking work, reviewing what you achieved this week and planning what to do next. | [Anna Store](https://anna.partners/store/@jessamyh/jh-task-tracker) · [Original app on GitHub](https://github.com/JessamyH/jh-task-tracker) |
+| **JH AI Observatory** | A local-first tool that tracks Claude Code and Codex usage, tokens and estimated API costs by model, project and day. | [GitHub](https://github.com/JessamyH/jh-ai-observatory) · [Agensi.io](https://www.agensi.io/skills/jh-ai-observatory-claude-code-codex-usage-tracker) |
 
 ## 🛠️ Tech Stack
 
