@@ -1,6 +1,6 @@
 # Hi, I'm Jessamy 👋
 
-**Cloud & DevOps Engineer · AI Product Builder ✨**
+**Cloud & DevOps Engineer** · *AI Product Builder*
 
 📍 Sydney, Australia
 
@@ -8,25 +8,21 @@ I build cloud infrastructure, automated delivery pipelines and practical AI prod
 
 I enjoy exploring emerging technologies and sharing engineering insights — from idea to deployment.
 
-## 🚀 Featured Projects
+## Featured Projects
 
-### ☁️ Cloud & DevOps
+**☁️ Cloud & DevOps**
 
-| Project | Description | Links |
-| --- | --- | --- |
-| **AWS Microservices Deployment** | | [YouTube](https://youtu.be/B0Qhtbgr5Ks) |
-| **AWS Cost Analysis** | | [View on Portfolio](https://jessamyh.com) |
-| **JH Task Tracker · AWS Deployment** | Provisioned S3 and CloudFront with Terraform and automated deployments with GitHub Actions and OIDC, without long-lived AWS credentials. | [GitHub](https://github.com/JessamyH/jh-taskops) |
-| **JH Gallery** | Built a media gallery with a Python and FFmpeg build pipeline, private S3 storage, CloudFront and Terraform. | [GitHub](https://github.com/JessamyH/jh-gallery) |
+- **AWS Microservices Deployment** — Containerised microservices on AWS ECS Fargate, with Terraform and automated CI/CD. [YouTube](https://youtu.be/B0Qhtbgr5Ks)
+- **AWS Cost Analysis** — A CUR-based AWS cost analytics pipeline with Athena, QuickSight dashboards and AI-assisted cost insights. [View on Portfolio](https://jessamyh.com)
+- **JH TaskOps** — AWS infrastructure for JH Task Tracker, built with Terraform and GitHub Actions. [Live demo](https://taskops.jessamyh.com) · [GitHub](https://github.com/JessamyH/jh-taskops)
+- **JH Gallery** — An AWS-hosted media gallery with an automated Python and FFmpeg build pipeline. [Live demo](https://gallery.jessamyh.com) · [GitHub](https://github.com/JessamyH/jh-gallery)
 
-### ✨ AI Products
+**✨ AI Products**
 
-| Project | Description | Links |
-| --- | --- | --- |
-| **JH Task Tracker** | An AI-powered productivity app for tracking work, reviewing what you achieved this week and planning what to do next. | [Anna Store](https://anna.partners/store/@jessamyh/jh-task-tracker) · [Original app on GitHub](https://github.com/JessamyH/jh-task-tracker) |
-| **JH AI Observatory** | A local-first tool that tracks Claude Code and Codex usage, tokens and estimated API costs by model, project and day. | [GitHub](https://github.com/JessamyH/jh-ai-observatory) · [Agensi.io](https://www.agensi.io/skills/jh-ai-observatory-claude-code-codex-usage-tracker) |
+- **JH Task Tracker** — An AI-powered app to track tasks, review your week and plan what’s next. [Anna Store](https://anna.partners/store/@jessamyh/jh-task-tracker) · [GitHub](https://github.com/JessamyH/jh-task-tracker)
+- **JH AI Observatory** — A dashboard for Claude Code and Codex usage, tokens and API costs, packaged as an Agent Skill. [Agensi.io](https://www.agensi.io/skills/jh-ai-observatory-claude-code-codex-usage-tracker) · [GitHub](https://github.com/JessamyH/jh-ai-observatory)
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 <a name="stack-aws"><img alt="AWS" src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white" /></a>
 <a name="stack-azure"><img alt="Azure" src="https://img.shields.io/badge/Azure-0078D4?style=flat-square" /></a>
@@ -37,15 +33,11 @@ I enjoy exploring emerging technologies and sharing engineering insights — fro
 <a name="stack-python"><img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" /></a>
 <a name="stack-linux"><img alt="Linux" src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" /></a>
 
-## 🎓 Certifications
+## Certifications
 
 [AWS Solutions Architect – Associate](https://www.credly.com/badges/93a69c26-a69c-4f6c-891b-a7c46aa91c4d) · [Azure Administrator Associate](https://learn.microsoft.com/en-us/users/17562735/credentials/6748b9518c869154) · [PMP®](https://www.credly.com/badges/6c7ede16-3f42-4c73-94a4-fe31a6031679)
 
-## 🌐 Find Me
+## Website
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-jessamyh.com-EEE8E2?style=flat-square&labelColor=765844&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+PHRleHQgeD0iMzIiIHk9IjQ4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iU2Vnb2UgVUksIEhlbHZldGljYSwgQXJpYWwsIHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNDYiIGZvbnQtd2VpZ2h0PSI3MDAiIGxldHRlci1zcGFjaW5nPSItMSIgZmlsbD0iI2ZmZmZmZiI+Skg8L3RleHQ+PC9zdmc+)](https://jessamyh.com)
 [![YouTube](https://img.shields.io/badge/YouTube-Jessamy%27s%20Journey-EEE8E2?style=flat-square&labelColor=C0392B&logo=youtube&logoColor=white)](https://www.youtube.com/@JessamyJourney)
-
----
-
-<p align="center"><strong>Build. Learn. Grow.</strong></p>
