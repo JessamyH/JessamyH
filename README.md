@@ -12,14 +12,14 @@ I enjoy exploring emerging technologies and sharing engineering insights — fro
 
 **☁️ Cloud & DevOps**
 
-- **AWS Microservices Deployment** — Containerised microservices on AWS ECS Fargate, with Terraform and automated CI/CD. [YouTube](https://youtu.be/B0Qhtbgr5Ks)
+- **AWS Microservices Deployment** — Containerised microservices on AWS ECS Fargate, with Terraform and automated CI/CD. [Project Video](https://youtu.be/B0Qhtbgr5Ks)
 - **AWS Cost Analysis** — A CUR-based AWS cost analytics pipeline with Athena, QuickSight dashboards and AI-assisted cost insights. [View on Portfolio](https://jessamyh.com)
 - **JH TaskOps** — AWS infrastructure for JH Task Tracker, built with Terraform and GitHub Actions. [Live demo](https://taskops.jessamyh.com) · [GitHub](https://github.com/JessamyH/jh-taskops)
 - **JH Gallery** — An AWS-hosted media gallery with an automated Python and FFmpeg build pipeline. [Live demo](https://gallery.jessamyh.com) · [GitHub](https://github.com/JessamyH/jh-gallery)
 
 **✨ AI Products**
 
-- **JH Task Tracker** — An AI-powered app to track tasks, review your week and plan what’s next. [Anna Store](https://anna.partners/store/@jessamyh/jh-task-tracker) · [GitHub](https://github.com/JessamyH/jh-task-tracker)
+- **JH Task Tracker** — An AI-powered app to track tasks, review your week and plan what’s next. [Anna Store](https://anna.partners/store/@jessamyh/jh-task-tracker) · [Product Video](https://youtu.be/Vu4RKTWwoUU) · [GitHub](https://github.com/JessamyH/jh-task-tracker)
 - **JH AI Observatory** — A dashboard for Claude Code and Codex usage, tokens and API costs, packaged as an Agent Skill. [Agensi.io](https://www.agensi.io/skills/jh-ai-observatory-claude-code-codex-usage-tracker) · [GitHub](https://github.com/JessamyH/jh-ai-observatory)
 
 ## Tech Stack
