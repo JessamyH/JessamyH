@@ -12,7 +12,7 @@ I enjoy exploring emerging technologies and sharing engineering insights — fro
 
 **☁️ Cloud & DevOps**
 
-- **AWS Microservices Deployment** — Containerised microservices on AWS ECS Fargate, with Terraform and automated CI/CD. [Project Video](https://youtu.be/B0Qhtbgr5Ks)
+- **AWS Microservices Deployment** — Containerised microservices on AWS ECS Fargate, with Terraform and automated CI/CD. [Technical Walkthrough](https://youtu.be/B0Qhtbgr5Ks)
 - **AWS Cost Analysis** — A CUR-based AWS cost analytics pipeline with Athena, QuickSight dashboards and AI-assisted cost insights. [View on Portfolio](https://jessamyh.com)
 - **JH TaskOps** — AWS infrastructure for JH Task Tracker, built with Terraform and GitHub Actions. [Live demo](https://taskops.jessamyh.com) · [GitHub](https://github.com/JessamyH/jh-taskops)
 - **JH Gallery** — An AWS-hosted media gallery with an automated Python and FFmpeg build pipeline. [Live demo](https://gallery.jessamyh.com) · [GitHub](https://github.com/JessamyH/jh-gallery)
