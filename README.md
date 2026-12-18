@@ -21,9 +21,9 @@ I enjoy exploring emerging technologies and sharing engineering insights — fro
 - **JH Task Tracker** — An AI-powered app to track tasks, review your week and plan what’s next. [Anna Store](https://anna.partners/store/@jessamyh/jh-task-tracker) · [Product Video](https://youtu.be/Vu4RKTWwoUU) · [GitHub](https://github.com/JessamyH/jh-task-tracker)
 - **JH AI Observatory** — A dashboard for Claude Code and Codex usage, tokens and API costs, packaged as an Agent Skill. [Agensi.io](https://www.agensi.io/skills/jh-ai-observatory-claude-code-codex-usage-tracker) · [GitHub](https://github.com/JessamyH/jh-ai-observatory)
 
-**🎨 Creative Projects**
+**🎨 Creative Project**
 
-- **JH Bedtime Dream** — Nine illustrated bedtime stories you can play at your own pace, from serving ghosts in a café to mixing records on a rainy night. [Play online](https://dream.jessamyh.com/) · [GitHub](https://github.com/JessamyH/jh-bedtime-dream)
+- **JH Bedtime Dream** — A collection of illustrated bedtime stories you can play at your own pace, from serving ghosts in a café to mixing records on a rainy night. [Play online](https://dream.jessamyh.com/) · [GitHub](https://github.com/JessamyH/jh-bedtime-dream)
 
 ## Tech Stack
 
