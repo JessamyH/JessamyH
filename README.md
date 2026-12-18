@@ -23,7 +23,7 @@ I enjoy exploring emerging technologies and sharing engineering insights — fro
 
 **🎨 Creative Projects**
 
-- **JH Bedtime Dream** — Nine illustrated bedtime stories you can play at your own pace, from serving ghosts in a café to mixing records on a rainy night. [Play online](https://dream.jessamyh.com/) · [GitHub](https://github.com/JessamyH/jh-bedtime-dream)
+- **JH Bedtime Dream** — A collection of illustrated bedtime stories you can play at your own pace, from serving ghosts in a café to mixing records on a rainy night. [Play online](https://dream.jessamyh.com/) · [GitHub](https://github.com/JessamyH/jh-bedtime-dream)
 
 ## Tech Stack
 
